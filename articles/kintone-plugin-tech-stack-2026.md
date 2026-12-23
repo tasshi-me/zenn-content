@@ -357,10 +357,10 @@ v26ではESMへの移行やレガシー設定 (eslintrc) の廃止があり、�
 
 ```js
 // v25まで
-import presetsTypescriptPrettier from "@cybozu/eslint-config/flat/presets/typescript-prettier";
+import presetsReactTypescriptPrettier from "@cybozu/eslint-config/flat/presets/react-typescript-prettier";
 
 // v26から
-import presetsTypescriptPrettier from "@cybozu/eslint-config/presets/typescript-prettier";
+import presetsReactTypescriptPrettier from "@cybozu/eslint-config/presets/react-typescript-prettier";
 ```
 
 ### @cybozu/oxlint-config について

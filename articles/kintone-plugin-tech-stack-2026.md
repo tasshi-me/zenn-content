@@ -314,7 +314,7 @@ v2では、2025版で紹介した `performance.chunkSplit` が非推奨になり
 ```
 :::
 
-::::details Vite (Rolldown) はどうなった？
+::::details Vite 8 (Rolldown) について
 
 2026年3月にリリースされたVite 8では、内部のバンドラーがRollupからRolldownに置き換わりました。
 
@@ -496,7 +496,7 @@ https://cybozu.dev/ja/kintone/ai/kintone-mcp-quickstart/
 - 開発ツールがcli-kintoneに統合され、旧ツールはメンテナンスが終了した
 - AIを使った開発が広がり、kintoneでも公式のMCPサーバーが提供されている
 
-型定義の追従や、1ファイルへのバンドルという制約など、引き続き改善を期待したい点もあります。
+型定義の追従や、バンドル時の制約など、引き続き改善を期待したい点もあります。
 2027年にどうなっているかも楽しみです。
 
 <!-- TODO: テンプレートリポジトリを2026版に更新したら、ここで紹介する -->

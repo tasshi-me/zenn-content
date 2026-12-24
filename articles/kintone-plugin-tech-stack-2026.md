@@ -146,10 +146,10 @@ https://cli.kintone.dev/guide/migration/migration-from-js-sdk/
 たとえば、開発用のマニフェストではプラグイン名に「(開発版)」と付けたり、デバッグ用のスクリプトを追加で読み込んだりできます。
 
 ```text
-src/
+public/
 ├── manifest.json      # 本番用
 ├── manifest.dev.json  # 開発用
-├── js/
+├── html/
 └── ...
 ```
 
@@ -503,6 +503,8 @@ https://cybozu.dev/ja/kintone/ai/kintone-mcp-quickstart/
 型定義の追従や、バンドル時の制約など、引き続き改善を期待したい点もあります。
 2027年にどうなっているかも楽しみです。
 
-<!-- TODO: テンプレートリポジトリを2026版に更新したら、ここで紹介する -->
+2025版で紹介したテンプレートも、2026年時点の技術スタックに更新しました。
+
+https://github.com/tasshi-me/kintone-plugin-template
 
 この記事が、kintoneプラグイン開発に取り組む方の参考になれば幸いです！

@@ -237,6 +237,6 @@ kintoneプラグイン開発では、一般的なフロントエンド開発の�
 
 参考までに、実際にこれらの技術スタックを使ったテンプレートを以下のリポジトリで公開しています。
 
-https://github.com/tasshi-me/kintone-plugin-template
+https://github.com/tasshi-me/kintone-plugin-template/tree/2025-12-03
 
 この記事がkintoneプラグイン開発を始める方の参考になれば幸いです！

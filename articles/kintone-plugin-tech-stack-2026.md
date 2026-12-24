@@ -393,13 +393,13 @@ Lintの速度に課題を感じている場合は、有力な選択肢になる�
 
 ```bash
 cli-kintone plugin pack \
-  --input ./src/manifest.json \
+  --input ./lib/manifest.json \
   --output ./dist/plugin.zip \
   --private-key ./private.ppk
 ```
 
 変化2で紹介したとおり、`--input` にはディレクトリではなくマニフェストファイルのパスを指定します。
-開発用のマニフェストでパッケージングしたいときは、`--input` を `./src/manifest.dev.json` などに変えるだけです。
+開発用のマニフェストでパッケージングしたいときは、`--input` を `./lib/manifest.dev.json` などに変えるだけです。
 
 https://cli.kintone.dev/guide/commands/plugin-pack/
 

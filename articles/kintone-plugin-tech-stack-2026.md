@@ -153,6 +153,10 @@ src/
 └── ...
 ```
 
+プラグイン名を分けておくと、kintoneのプラグイン一覧でも区別しやすくなります。
+
+![kintoneのプラグイン一覧に、リリース版と開発版のプラグインが並んでいる様子](/images/kintone-plugin-tech-stack-2026/plugin-list-dev-release.png)
+
 #### 公式のAPIでアップロードする
 
 `plugin-uploader` は、[Puppeteer](https://pptr.dev/) でブラウザを自動操作し、kintoneの画面からプラグインをアップロードする仕組みでした。

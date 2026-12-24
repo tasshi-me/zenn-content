@@ -449,7 +449,7 @@ kintone MCP ServerはローカルMCPサーバーなので、開発環境で起�
 また、ほかの依存パッケージと同じように、バージョンをlockfileで固定・管理できます。
 
 ```bash
-npm install -D @kintone/mcp-server
+pnpm add -D @kintone/mcp-server
 ```
 
 kintone MCP Serverには、kintoneの認証情報が必要です。
@@ -460,8 +460,8 @@ kintone MCP Serverには、kintoneの認証情報が必要です。
   "mcpServers": {
     "kintone": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["kintone-mcp-server"],
+      "command": "pnpm",
+      "args": ["exec", "kintone-mcp-server"],
       "env": {
         "KINTONE_BASE_URL": "${KINTONE_BASE_URL}",
         "KINTONE_USERNAME": "${KINTONE_USERNAME}",

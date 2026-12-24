@@ -429,6 +429,8 @@ https://cli.kintone.dev/guide/commands/plugin-upload/
 
 変化3で紹介した2つのMCPサーバーは、どちらもリポジトリの `.mcp.json` に設定して、チームで共有しています。
 
+![Claude Codeで、プロジェクトの.mcp.jsonにあるkintone-docsとkintoneの2つのMCPサーバーを有効にするか確認する画面](/images/kintone-plugin-tech-stack-2026/claude-code-mcp-servers-found.png)
+
 ### kintone Documentation MCP Server
 
 kintone Documentation MCP ServerはリモートMCPサーバーなので、ローカルで起動する必要はありません。
@@ -494,7 +496,7 @@ https://cybozu.dev/ja/kintone/ai/kintone-mcp-quickstart/
 | AIによる開発支援        | [kintone MCP Server](https://github.com/kintone/mcp-server)、[kintone Documentation MCP Server](https://cybozu.dev/ja/kintone/ai/kintone-documentation-mcp-overview/) |
 
 技術スタックの骨格は2025年から大きくは変わっていません。
-一方で、周辺の環境は大きく変わりました。
+一方で、周辺の環境には様々な変化がありました。
 
 - JavaScript APIが拡充され、情報の取得やUIの操作・構築などがJavaScript APIで実現できるようになった
 - 開発ツールがcli-kintoneに統合され、旧ツールはメンテナンスが終了した
